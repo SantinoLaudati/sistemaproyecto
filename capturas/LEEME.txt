@@ -1,0 +1,2 @@
+Capturas de la Actividad 5:
+- ejecucion_struct.png: Pendiente de capturar tras compilar y ejecutar g++ src/main.cpp -o src/sistemaproyecto.exe (local o en OnlineGDB).

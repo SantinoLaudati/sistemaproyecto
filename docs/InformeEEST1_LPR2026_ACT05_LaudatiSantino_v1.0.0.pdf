@@ -1,0 +1,124 @@
+%PDF-1.4
+%????
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [9 0 R 13 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Length 1183 >>
+stream
+BT /F2 15 Tf 0.07 0.09 0.15 rg 86.89 651.89 Td (Actividad 5: Modelado de Datos con Estructuras \(struct\) y) Tj ET
+BT /F2 15 Tf 0.07 0.09 0.15 rg 265.02 629.89 Td (Punteros) Tj ET
+BT /F1 12 Tf 0.25 0.28 0.35 rg 214.06 601.89 Td (Proyecto SISTEMAPROYECTO) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 201.78 557.89 Td (Santino Laudati - 5to Anio 3ra Division) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 183.13 539.89 Td (E.E.S.T. N.o 1 "Eduardo Ader" - Vicente Lopez) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 157.23 521.89 Td (Laboratorio de Programacion \(LPR\) - 5to 3ra Grupos A-B) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 109.98 503.89 Td (Docentes: Prof. Mansilla Munoz York Elias y Prof. Yamil De Jesus Ganduglia) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 251.66 485.89 Td (Ciclo Lectivo 2026) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 151.07 467.89 Td (Cuenta de GitHub: SantinoLaudati \(santilaudati@gmail.com\)) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 140.18 443.89 Td (Repositorio: ) Tj ET
+BT /F1 11 Tf 0.11 0.31 0.85 rg 202.22 443.89 Td (https://github.com/SantinoLaudati/sistemaproyecto) Tj ET
+0.11 0.31 0.85 RG 0.6 w 202.22 441.89 m 455.11 441.89 l S
+BT /F1 10 Tf 0.2 0.2 0.2 rg 517.98 799.89 Td (1) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [202.22 440.89 455.11 454.89] /Border [0 0 0] /A << /S /URI /URI (https://github.com/SantinoLaudati/sistemaproyecto) >> >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >>  >> /Contents 7 0 R /Annots [8 0 R] >>
+endobj
+10 0 obj
+<< /Length 4512 >>
+stream
+BT /F2 12 Tf 0.07 0.09 0.15 rg 261.8 763.89 Td (Introduccion) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 94 743.89 Td (Este informe documenta el modelado de entidades mediante estructuras \(struct\) en) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 727.39 Td (C++, utilizando pasaje por direccion con punteros y el operador flecha \(->\) para estructurar) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 710.89 Td (datos complejos aplicables al Proyecto Integrador Anual \(P.I.A.\).) Tj ET
+BT /F2 12 Tf 0.07 0.09 0.15 rg 267.88 684.39 Td (Desarrollo) Tj ET
+BT /F2 11.5 Tf 0.12 0.23 0.54 rg 72 658.39 Td (Modelo struct y flujo de ramas) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 94 641.39 Td (En src/main.cpp se definio struct EntidadProyecto con id \(int\), nombre \(char[50]\) y) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 624.89 Td (metrica \(float\). La funcion cargarDatos\(EntidadProyecto* ptr\) recibe &miEntidad y carga los) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 608.39 Td (campos por referencia. El repositorio trabaja con las ramas main y development.) Tj ET
+BT /F2 11.5 Tf 0.12 0.23 0.54 rg 72 581.89 Td (Cuestionario Tecnico de Control) Tj ET
+BT /F2 11 Tf 0.07 0.09 0.15 rg 94 564.89 Td (1. Heterogeneidad:) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 200.75 564.89 Td (Un struct agrupa variables de tipos distintos bajo una misma) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 548.39 Td (entidad logica en bloques contiguos de memoria, evitando variables sueltas y simplificando) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 531.89 Td (la firma de las funciones.) Tj ET
+BT /F2 11 Tf 0.07 0.09 0.15 rg 94 511.39 Td (2. Operador Flecha \(->\):) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 229.89 511.39 Td (El compilador no permite ptr.id porque ptr es un puntero) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 494.89 Td (\(guarda una direccion, no la estructura\). El operador -> desreferencia el puntero y accede al) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 478.39 Td (miembro en un solo paso, equivalente a \(*ptr\).id.) Tj ET
+BT /F2 11 Tf 0.07 0.09 0.15 rg 94 457.89 Td (3. Eficiencia en RAM:) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 216.46 457.89 Td (Pasar por direccion \(&miEntidad\) envia solo 8 bytes \(en 64 bits\) y) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 441.39 Td (modifica el objeto original, evitando copiar toda la estructura en la pila.) Tj ET
+BT /F2 11 Tf 0.07 0.09 0.15 rg 94 420.89 Td (4. Buffer de Entrada \(cin.ignore\(\)\):) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 283.49 420.89 Td (Despues de leer un entero con cin >> ptr->id, queda) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 404.39 Td (un salto de linea \(\\n\) en el buffer; omitir cin.ignore\(\) hace que cin.getline\(\) lea ese salto) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 387.89 Td (vacio y saltee el ingreso del nombre.) Tj ET
+BT /F2 11 Tf 0.07 0.09 0.15 rg 94 367.39 Td (5. Aplicacion al P.I.A.:) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 219.58 367.39 Td (Representa una entidad o sensor del prototipo integrador) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 350.89 Td (compuesta por su identificador \(id\), descripcion del modulo \(nombre\) y medicion operativa) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 334.39 Td (\(metrica\).) Tj ET
+BT /F2 12 Tf 0.07 0.09 0.15 rg 265.4 307.89 Td (Conclusion) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 94 287.89 Td (Combinar struct con punteros y operador flecha optimiza la memoria y sienta la base) Tj ET
+BT /F1 11 Tf 0.07 0.09 0.15 rg 72 271.39 Td (estructural para evolucionar hacia clases en POO.) Tj ET
+BT /F2 12 Tf 0.07 0.09 0.15 rg 262.78 244.89 Td (Referencias) Tj ET
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 72 224.89 Td (American Psychological Association. \(2020\). Publication manual of the American Psychological) Tj ET
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 94 208.89 Td (Association \(7.a ed.\). ) Tj ET
+BT /F1 10.5 Tf 0.11 0.31 0.85 rg 196.38 208.89 Td (https://doi.org/10.1037/0000165-000) Tj ET
+0.11 0.31 0.85 RG 0.5 w 196.38 207.39 m 366.69 207.39 l S
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 72 188.89 Td (Laudati, S. \(2026\). sistemaproyecto [Repositorio de codigo fuente]. GitHub.) Tj ET
+BT /F1 10.5 Tf 0.11 0.31 0.85 rg 94 172.89 Td (https://github.com/SantinoLaudati/sistemaproyecto) Tj ET
+0.11 0.31 0.85 RG 0.5 w 94 171.39 m 335.4 171.39 l S
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 72 152.89 Td (Mansilla Munoz, Y. E. \(2026\). Actividad 5: Modelado de datos con estructuras \(struct\) y) Tj ET
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 94 136.89 Td (punteros [Material de clase]. E.E.S.T. N.o 1 Eduardo Ader.) Tj ET
+BT /F1 10 Tf 0.2 0.2 0.2 rg 517.98 799.89 Td (2) Tj ET
+
+endstream
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [196.38 206.89 366.69 219.89] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1037/0000165-000) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [94 170.89 335.4 183.89] /Border [0 0 0] /A << /S /URI /URI (https://github.com/SantinoLaudati/sistemaproyecto) >> >>
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >>  >> /Contents 10 0 R /Annots [11 0 R 12 0 R] >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000128 00000 n 
+0000000225 00000 n 
+0000000327 00000 n 
+0000000432 00000 n 
+0000000527 00000 n 
+0000001762 00000 n 
+0000001937 00000 n 
+0000002116 00000 n 
+0000006681 00000 n 
+0000006843 00000 n 
+0000007014 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+7203
+%%EOF

@@ -1,0 +1,64 @@
+%PDF-1.4
+%????
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [8 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Length 1705 >>
+stream
+BT /F2 9 Tf 0.12 0.25 0.69 rg 56.7 785.19 Td (MANUAL DEL PROGRAMADOR) Tj ET
+BT /F2 15 Tf 0.07 0.09 0.15 rg 56.7 767.19 Td (Sistema Proyecto - Modelado con struct) Tj ET
+BT /F3 10.5 Tf 0.3 0.33 0.4 rg 56.7 747.19 Td (Actividad 5 - Estructuras, punteros y operador flecha) Tj ET
+BT /F1 9.5 Tf 0.25 0.28 0.35 rg 56.7 732.19 Td (Estudiante: Santino Laudati \(5to 3ra\) | E.E.S.T. N.o 1 'Eduardo Ader' | GitHub: SantinoLaudati/sistemaproyecto) Tj ET
+0.12 0.25 0.69 RG 1.5 w 56.7 722.19 m 538.58 722.19 l S
+BT /F2 11.5 Tf 0.12 0.23 0.54 rg 56.7 700.19 Td (1. Modelo de datos) Tj ET
+0.96 0.97 0.99 rg 0.80 0.84 0.89 RG 0.7 w 56.7 610.69 481.88 76.5 re B
+BT /F4 8.8 Tf 0.07 0.09 0.15 rg 64.7 673.19 Td (struct EntidadProyecto {) Tj ET
+BT /F4 8.8 Tf 0.07 0.09 0.15 rg 64.7 660.69 Td (    int   id;) Tj ET
+BT /F4 8.8 Tf 0.07 0.09 0.15 rg 64.7 648.19 Td (    char  nombre[50];) Tj ET
+BT /F4 8.8 Tf 0.07 0.09 0.15 rg 64.7 635.69 Td (    float metrica;) Tj ET
+BT /F4 8.8 Tf 0.07 0.09 0.15 rg 64.7 623.19 Td (};) Tj ET
+BT /F2 11.5 Tf 0.12 0.23 0.54 rg 56.7 594.69 Td (2. Pasaje por direccion y compilacion) Tj ET
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 56.7 577.69 Td (cargarDatos\(EntidadProyecto* ptr\) recibe &miEntidad y utiliza ptr->id, cin.ignore\(\),) Tj ET
+BT /F1 10.5 Tf 0.07 0.09 0.15 rg 56.7 562.69 Td (cin.getline\(ptr->nombre, 50\) y ptr->metrica. El repositorio emplea las ramas main y development.) Tj ET
+0.96 0.97 0.99 rg 0.80 0.84 0.89 RG 0.7 w 56.7 508.69 481.88 39 re B
+BT /F4 8.8 Tf 0.07 0.09 0.15 rg 64.7 533.69 Td (g++ src/main.cpp -o src/sistemaproyecto.exe) Tj ET
+BT /F4 8.8 Tf 0.07 0.09 0.15 rg 64.7 521.19 Td (.\\src\\sistemaproyecto.exe) Tj ET
+BT /F1 10 Tf 0.2 0.2 0.2 rg 533.28 799.89 Td (1) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >>  >> /Contents 7 0 R  >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000425 00000 n 
+0000000520 00000 n 
+0000002277 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+2441
+%%EOF
